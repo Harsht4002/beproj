@@ -1,0 +1,8 @@
+numpy
+trimesh
+networkx
+scipy
+rtree      # optional, speeds adjacency queries (only if you plan spatial indexing)
+matplotlib # optional, for visualization
+REQ
+open3d
